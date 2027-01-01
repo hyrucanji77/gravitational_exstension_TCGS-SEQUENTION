@@ -1,0 +1,15 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# Local typesetting sources and build files
+*.tex
+*.bib
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*Overleaf*.zip
