@@ -1,0 +1,9 @@
+Spherical: m=1  b0=1/8  d0=377/2880
+  recovered tau=1  gamma=1  nu*U_star=1
+Mixed angular modes: m=5/6  b0=25/448  d0=170421329/1137991680
+  recovered tau=7/3  gamma=3/2  nu*U_star=14/9
+  shifted d0=195642569/1137991680  recovered tau=7/3  gamma=3/2
+  log reference, translation and translated full residual passed
+Mixed angular modes: m=-21/4  b0=35/64  d0=11811617/10450944
+  recovered tau=9/5  gamma=2/7  nu*U_star=63/10
+PASS

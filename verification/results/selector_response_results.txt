@@ -1,0 +1,10 @@
+Triaxial prescribed-source determinant, eight extrema, 4 pi G rho_bar = 1
+eta    tau   bend    local alpha    local tau    tau/alpha    chart offset
+0.50  0.35  0.00     0.50000000    0.35000000    0.70000000    0.00000000
+0.50  0.35  0.40     0.70000000    0.49000000    0.70000000   -0.28571429
+1.00  0.25  0.00     1.00000000    0.25000000    0.25000000    0.00000000
+1.00  0.25  0.40     1.40000000    0.35000000    0.25000000   -0.28571429
+Maximum absolute inversion error 4.457E-41
+Maximum change on step and Fourier refinement 3.120E-40
+Single shell with unknown chart curvature: rank loss detected
+PASS

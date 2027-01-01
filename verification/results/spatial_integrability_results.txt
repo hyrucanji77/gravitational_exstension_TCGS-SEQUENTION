@@ -1,0 +1,6 @@
+Quadratic vector dimension 18, skew rank 15 joint rank 18
+Gradient kernel dimension 3, divergence exactly 4 (c.Y) |Y|^2 after scaling
+Dimensionless k=gamma=a_*=1, y_e=1.8, beta=0.45, delta=0
+Transverse skew coefficient (3,1) 0.186077159133
+Cubic harmonic factor B2-3A2 -0.521677828940
+PASS

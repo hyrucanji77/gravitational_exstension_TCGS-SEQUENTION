@@ -1,0 +1,15 @@
+Finite reference, eta=0. All quantities in manufactured code units.
+Exterior h=m/r+(c1*z+c3*z^3)/r^3, z=Y3/r
+m=2.160000000000 c1=-0.618388560977 c3=0.811313359567
+r= 12 max |r^5 div F|=4.55622662e-2
+r= 24 max |r^5 div F|=1.13416041e-2
+r= 48 max |r^5 div F|=2.83231470e-3
+r= 96 max |r^5 div F|=7.07885380e-4
+r=192 max |r^5 div F|=1.76959258e-4
+r=384 max |r^5 div F|=4.42390589e-5
+Input a=0.45000000 theta=0.09000000 M0=2.802832264885
+Recovered y_e=1.800000000000 D=1.038086024031 b=0.900000000000 zeta=0.400000000000
+L=2.000000000000 U_star=1.200000000000 Lambda=1.800000000000 sqrt(tau)=0.600000000000
+Coordinate change L -> 2.5 L gives the same sqrt(tau)=0.600000000000
+Same dimensionless data, M0 -> 2.5 M0 and p_e -> p_e/2.5 give sqrt(tau)=1.500000000000
+PASS

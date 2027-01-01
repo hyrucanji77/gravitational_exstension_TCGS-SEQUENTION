@@ -1,0 +1,27 @@
+Vacuum probes: cumulative ranks [3, 6, 8]
+Weighted stability certificate: exact PSD pivots 4/3, 45/4, 26/5, 36/13, 13/18, 245/52, 2152/441, 5278/1345, 0
+Cubic obstruction: exact rank 10, determinant 22674816
+Unique positive threshold: 1.16399653139 < 1.163996531398102 < 1.16399653141
+beta=0.45, y=1.8, delta=0
+  mu=0.98801860201663  mu'=0.06438803276265  mu''=-0.28779169386728
+  mu+y mu'=1.10391706098939  2 mu'+y mu''=-0.38924898343580
+  x_e=1.77843348362993  R_A=1.11730392397087  R_Q=1.11387443034982  gap=0.3069436657%
+  a=0.06202571971116  b=-0.33560066980604  max flux Hessian error=4.65e-10
+  P(t)=-0.76978070778415 t + 1.56503348681855 t^3
+  P(1)=0.79525277903439  positive interior zero=0.70132883314152
+  B=A, eta=1/2: M/M0=2
+  B=A, eta=0: M/M0=1
+  B=I, eta=1/2: implied fractions 0.50606334635751, 0.45293257769915
+  incompatible M/M0 (transverse, parallel) 2.02455110918695, 1.82792825753400
+beta=0.45, y=1.8, delta=0.0001
+  mu=0.98801980015643  mu'=0.06438159395937  mu''=-0.28776291469789
+  mu+y mu'=1.10390666928329  2 mu'+y mu''=-0.38921005853746
+  x_e=1.77843564028157  R_A=1.11729205134201  R_Q=1.11386324988289  gap=0.3068849774%
+  a=0.06201973384170  b=-0.33557184807847  max flux Hessian error=5.15e-10
+  P(t)=-0.76970998497040 t + 1.56489314881075 t^3
+  P(1)=0.79518316384035  positive interior zero=0.70132806054211
+  B=A, eta=1/2: M/M0=2
+  B=A, eta=0: M/M0=1
+  B=I, eta=1/2: implied fractions 0.50606273267078, 0.45293684141307
+  incompatible M/M0 (transverse, parallel) 2.02454859380651, 1.82794250408493
+All checks passed.

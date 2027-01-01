@@ -1,0 +1,5 @@
+original  m 5/4 gain 2/5 alpha 3/2 tau 7/3 even coefficient 1575/8 residual through order 8 = 0
+original  m -2/3 gain 3/2 alpha 4/5 tau 9/7 even coefficient 432/7 residual through order 8 = 0
+increment m 5/4 gain 2/5 alpha 3/2 tau 7/3 even coefficient 2625/8 residual through order 8 = 0
+increment m -2/3 gain 3/2 alpha 4/5 tau 9/7 even coefficient -864/7 residual through order 8 = 0
+PASS

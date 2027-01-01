@@ -1,0 +1,48 @@
+Matched first variation. x=R/sqrt(tau), P=potential, F=acceleration
+eta=0.3  mass inside x=128: 1.428571428571  target=1.428571428571  heat terms=31
+  half of enhancement: x_P=1.0700813173 x_F=2.4245618248
+eta=0.5  mass inside x=128: 2.000000000000  target=2.000000000000  heat terms=55
+     x             P               F           M(<R)/M0
+   0.1   1.045451472364   1.000058676208   1.000058676208
+   1.0   1.427282852753   1.051548236436   1.051548236436
+   2.0   1.725404442232   1.286519827736   1.286519827736
+   5.0   1.977569987338   1.884415557457   1.884415557457
+  10.0   1.999650507251   1.996740791902   1.996740791902
+  20.0   1.999999915336   1.999998505594   1.999998505594
+  half of enhancement: x_P=1.2014274604 x_F=2.7153842539
+eta=0.7  mass inside x=128: 3.333333333333  target=3.333333333333  heat terms=107
+  half of enhancement: x_P=1.4520108623 x_F=3.3006991500
+Maximum Fourier vs series: P 8.882e-16, F 4.441e-16
+Maximum Fourier refinement change 4.441e-16
+Maximum enclosed-mass vs F 4.441e-16, refinement change 7.994e-15
+Anisotropic check, y_e=1.8, beta=.45, floor=0, tau=.7, eta=.5, G*M0=1
+  X=(1,-2,3), gradient: -0.036971265370 0.073942530740 -0.099269136831
+  Maximum absolute difference from Fourier potential derivative 5.368e-14
+  transverse/parallel at physical r=2 sqrt(tau): 0.970226396607  feedback-free ratio 0.946050540115
+Near-critical bounds at c=x sqrt(-log eta)=2, normalised by (1-eta)
+  limiting P=0.864664716763 F=0.593994150290
+  -log eta=0.100: P=0.871211077379, F=0.613629337260, upper error bound=0.095162581964
+  -log eta=0.010: P=0.865339143219, F=0.596017429658, upper error bound=0.009950166251
+  -log eta=0.001: P=0.864732361855, F=0.594197085564, upper error bound=0.000999500167
+  limiting half-height c for F=1.678346990017
+Sum rule and inversion at tau=.7, in matched distance R
+ eta    dimensionless integral  physical integral    eta recovered    tau recovered
+ 0.3         1.836734693878     1.285714285714   0.300000000000   0.700000000000
+ 0.5         6.000000000000     4.200000000000   0.500000000000   0.700000000000
+ 0.7        23.333333333333    16.333333333333   0.700000000000   0.700000000000
+  maximum dimensionless error 1.421e-14, physical refinement change 0.000e+00
+Axis reversal at fixed y_e=1.8, beta=.45, floor=0, eta=.95, tau=.7
+  physical r/sqrt(tau), transverse/parallel
+     0.10  0.946076654369
+     1.00  0.965739633874
+     2.00  1.009150492158
+     3.00  1.020151117890
+     5.00  1.012740689300
+     8.00  0.997890954169
+    10.00  0.988584891999
+    20.00  0.958887752765
+  two crossings, r/sqrt(tau): 1.723004649122 7.572371512650
+  two crossings, r/sqrt(tau*A_parallel): 1.639903250101 7.207152146046
+  two crossings, r: 1.441569115453 6.335500550700
+  maximum Fourier comparison error 4.441e-16
+PASS

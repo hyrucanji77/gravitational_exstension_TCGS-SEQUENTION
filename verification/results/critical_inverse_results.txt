@@ -1,0 +1,20 @@
+Compact anisotropic tangent, tau=1
+Harmonic ranks through degrees 0, 1, 2: 1 4 9
+Jet kernel: Laplacian. Compact harmonic Gram rank: 9
+Nine harmonic source moments: 0 0 0 0 0 0 0 0 0
+Integral of zeta = (1048576/22309287) pi/sqrt(6)
+Trace source moment / integral of zeta = -12
+k' = integral of zeta / (2 pi) = 0.0095941963412241
+
+Finite heat transformation, tau=1
+n=48  integral d = 3.1415926535898  k = 0.5
+Maximum absolute errors in d, u, Delta u: 4.7151e-11 4.7274e-11 2.1026e-10
+n=80  integral d = 3.1415926535898  k = 0.5
+Maximum absolute errors in d, u, Delta u: 2.0817e-17 1.3878e-17 3.4694e-18
+Maximum absolute change on refinement: 2.1026e-10
+Point                         d                    u              Delta u
+(0.0, 0.0, 0.0)           -0.021188174213     -0.037235570100     -0.008920274142
+(1.0, 0.0, 0.0)           -0.007800302656     -0.040575174225     -0.004424860774
+(0.0, 0.0, 1.0)           -0.021898496587     -0.037017914211     -0.008881567905
+(1.0, -2.0, 0.5)          -0.002908359878     -0.042711438627     -0.001232906287
+PASS

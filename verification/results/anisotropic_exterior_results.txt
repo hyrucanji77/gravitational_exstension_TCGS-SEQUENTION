@@ -1,0 +1,14 @@
+inverse order 2 homogeneous degrees [1, 3] log multipliers [-30, 70]
+inverse order 3 homogeneous degrees [2, 4] log multipliers [-70, 126]
+inverse order 4 homogeneous degrees [3, 5] log multipliers [-126, 198]
+radial lower orders: nonzero forcing degrees [0, 1, 3]
+  log coefficient degree 3
+  exact residual coefficients through inverse power 8 all vanish
+mixed modes: nonzero forcing degrees [0, 1, 2, 3, 4, 6]
+  log coefficient degree 3
+  exact residual coefficients through inverse power 8 all vanish
+  translation check passed for shift (1/7,-1/4,3/5)
+cancelled resonance: nonzero forcing degrees [0, 1, 2, 4, 6]
+  log coefficient degree none
+  exact residual coefficients through inverse power 8 all vanish
+PASS

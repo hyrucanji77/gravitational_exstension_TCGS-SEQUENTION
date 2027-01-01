@@ -1,0 +1,17 @@
+Manufactured source transport in matched units, zero background
+a=1.25, t=0.7, h=1/r for r>=1. Reference fixed before inversion.
+radius      load mass    reference mass    difference
+ 0.3      0.28642487328     0.19744000257    -0.0889848707
+ 0.6      0.90860615693     0.79053285553    -0.1180733014
+ 0.9      0.99997435646     0.99691423906    -0.0030601174
+Self-reference discrepancy in four shell masses, L1=0.2361466028
+panels/unit   recovered a   recovered t  sqrt(t)      det      steps
+    24     1.2500000000  0.7000000000 0.8366600265 1.56544e-04   6
+    48     1.2500000000  0.7000000000 0.8366600265 1.56544e-04   6
+Held-out cumulative mass error at 0.9=4.441e-16
+Covariance derivative vs centred differences at 0.38=3.931e-11
+Two conservative allocations on the same manufactured source
+side=0 mass=1 a=1.25000000 t=0.70000000 check=4.44e-16
+side=1 mass=1 a=1.25000000 t=1.05000000 check=1.11e-16
+Four-cell total variation=0.0515024329
+PASS

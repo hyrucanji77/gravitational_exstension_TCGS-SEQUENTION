@@ -1,0 +1,23 @@
+Exact rational inequalities, gamma=tau=a_*=1, beta=0.45, y_e=1.8
+P <= 1/20, shifted y range 3499/2000 3701/2000
+Taylor lower sum through 13 > 64, ||S^-1|| <= 101/100
+Lipschitz upper bound 1.163227189988 < 6/5
+M <= 1.06, m >= 0.88, covariance b <= 0.036
+Flux lower 0.640000000000, determinant upper 0.596831510912, gap 0.043168489088
+Uniform in tau, epsilon <= 1/100, P <= 1/120 in these units
+b0 4.070707070707, d0 0.959695969597, b1 4.284508275755, delta 0.163425296909
+Flux lower 0.940000000000, determinant upper 0.880425131385, gap 0.059574868615
+Additional determinant identity checks on 301 rational spectra
+
+Triaxial Gaussian input, A=.06, D=diag(1/4,1/9,1/16)
+Gradient upper 0.036391839583
+Y (0, 0, 0) conditional Schur trace 9.173834826e-05 determinant 3.439828686e-15
+Y (1, -2, 3) conditional Schur trace 9.185870075e-05 determinant 6.637691043e-15
+Y (-3, 0.5, 2) conditional Schur trace 8.508449549e-05 determinant 3.916031914e-15
+Y (4, 3, -2) conditional Schur trace 2.156298143e-05 determinant 1.254218758e-16
+Gaussian moments S 0.196141012619 D 0.244225005023
+ n  R       S               D              flux           2 int Q        direct residual
+19  9   0.19614127071   0.24422547730   0.19614173519   0.00146016033   0.19760182108
+29 10   0.19614101262   0.24422500502   0.19614147809   0.00146015578   0.19760163386
+Max grid change 4.723e-07, integration-by-parts discrepancy 6.707e-12
+PASS

@@ -1,0 +1,16 @@
+Closed form vs angular quadrature, max absolute gap < 2e-13
+R=dI_parallel/dI_perp. 1001 log-spaced x between 0.05 and 5.
+y1 y2    R(.05)     R(.50)     R(5)        min abs(dI_perp)   min step
+0.2 0.6    3.040418   1.776501   1.251833   5.740941e-03    8.0906e-04
+0.4 1.0   12.670453   1.814532   1.170910   2.316772e-03    6.4901e-04
+1.8 3.0   -1.753725  -0.583090   0.698750   7.814844e-04    1.0432e-03
+1.2 2.0   -1.969641  -1.889417  -9.707638   turns inside sample
+Additional pair (1.2, 2.0), target R=-1.93
+bracket .139 .141 signed numerator -6.5911020E-6 7.4445296E-6
+x=0.139934440757  dI_perp=0.0200444598  R=-1.930000000  dK/dI_perp=0.434748529
+bracket .772 .773 signed numerator 8.8188818E-7 -5.4992522E-7
+x=0.772615821144  dI_perp=0.0063917265  R=-1.930000000  dK/dI_perp=1.000626997
+alpha2/alpha1 for equal second moments=3.136000863
+Second-moment signal coefficient at x=.5, both fields Newtonian
+max absolute difference < 1.e-12
+PASS

@@ -1,0 +1,30 @@
+Zero gain, radial linear flux, prescribed compact reference.
+Density proportional to [1-(r/6)^2]_+^3. Radii in units sqrt(tau).
+All differences use the maximum absolute enclosed mass fraction.
+N counts panels in [0,6]. Heat cutoff 24, image check cutoff 27.
+gap = final separation of the two starts, res = midpoint residual
+change = shared-node difference from N/2
+star = Richardson extrapolation from N/2 and N on the common grid
+image-res = separate residual of star, star-diff = change from prior pair
+  N kappa steps    gap       res       change    star(1)      image-res star-diff
+ 48     1    7   1.59e-12  1.33e-13      --          --          --        --
+ 48    10   14   6.63e-12  1.22e-12      --          --          --        --
+ 48    40    9   2.29e-13  1.12e-13      --          --          --        --
+ 48    80    5   5.00e-13  2.50e-13      --          --          --        --
+ 48   160    3   5.00e-15  2.44e-15      --          --          --        --
+ 96     1    7   1.58e-12  1.31e-13  2.084e-06  0.0304905740  9.217e-10     --
+ 96    10   14   6.57e-12  1.21e-12  1.821e-05  0.0571763016  1.269e-08     --
+ 96    40    9   2.22e-13  1.08e-13  9.707e-05  0.2870824813  5.451e-08     --
+ 96    80    5   4.89e-13  2.44e-13  1.103e-04  0.5373686462  1.590e-07     --
+ 96   160    3   5.05e-15  2.55e-15  6.690e-05  0.8428340128  1.863e-07     --
+192     1    7   1.58e-12  1.30e-13  5.209e-07  0.0304905740  5.760e-11 5.059e-11
+192    10   14   6.56e-12  1.21e-12  4.555e-06  0.0571763014  7.905e-10 8.520e-10
+192    40    9   2.21e-13  1.08e-13  2.433e-05  0.2870824819  3.392e-09 5.084e-09
+192    80    5   4.90e-13  2.45e-13  2.760e-05  0.5373686255  9.945e-09 2.135e-08
+192   160    3   5.05e-15  2.55e-15  1.689e-05  0.8428340024  1.181e-08 1.298e-08
+384     1    7   1.58e-12  1.30e-13  1.302e-07  0.0304905740  3.478e-12 3.183e-12
+384    10   14   6.56e-12  1.21e-12  1.139e-06  0.0571763014  4.850e-11 5.339e-11
+384    40    9   2.21e-13  1.08e-13  6.082e-06  0.2870824819  2.116e-10 3.177e-10
+384    80    5   4.93e-13  2.46e-13  6.902e-06  0.5373686243  6.225e-10 1.336e-09
+384   160    3   5.44e-15  2.78e-15  4.223e-06  0.8428340018  7.383e-10 8.074e-10
+PASS

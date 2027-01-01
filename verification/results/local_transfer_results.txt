@@ -1,0 +1,13 @@
+Quadratic response on symmetric Hessians: exact rank 18/18, |det|=2
+Integrated tangent: split error 4.039e-15, flux-difference error 7.635e-16
+Starting-point tangent: split defect 0.0031215481
+h          secant / quadratic   endpoint / quadratic    endpoint / secant
+0.1              0.9930502757           1.9722603773         1.9860629674
+0.01             0.9999302085           1.9997208400         1.9998604133
+0.001            0.9999993021           1.9999972082         1.9999986041
+0.0001           0.9999999930           1.9999999721         1.9999999860
+Gaussian: lambda=1.012053264056, alpha=0.994045143431, b=0.997022571715, theta=0.997013680162
+z_3=-1.475350271744, C=16063.4187806713, attained y=2.500000000000, d2/d1=0.907350005431
+Original eigenvalues: 0.005954856569, 0.501493159919, 0.502303258239   determinant 0.001500038185
+Extended eigenvalues: -0.006026632028, 0.495484525342, 0.548414858660   determinant -0.001637623205
+PASS

@@ -1,0 +1,14 @@
+Exact response coefficients on a manufactured homologous family
+nodes   input alpha,tau     recovered alpha,tau         I1/I0      upper
+16    1.2500 0.7000     1.2500000000 0.7000000000   1.97514235 22.09090909
+16    0.7500 0.0650     0.7500000000 0.0650000000   11.71764945 22.09090909
+32    1.2500 0.7000     1.2500000000 0.7000000000   1.97514235 22.09090909
+32    0.7500 0.0650     0.7500000000 0.0650000000   11.71764945 22.09090909
+Two finite masses 1,2; match .20 and .80 quantiles, hold out .50.
+fine N    alpha        tau        held-out radius gap   determinant
+ 192   1.249994284  0.999987351  2.1310e-07         6.63540e-04
+ 384   1.249999195  0.999998528  1.8172e-08         6.63527e-04
+Mass x4, fixed a*: C2/C1 = 1/4
+Mass x4, a* x4: C2/C1 = 1
+Same tau, doubled Lambda: nu2/nu1 = 1/2 pair rejected
+PASS

@@ -1,0 +1,17 @@
+Supercritical matched diagnostic: eta=2, tau=1
+K=0.832554611158, exclusion radius pi/K=3.773437335506
+Positive unit bump: trace 0.983620263806, lower bound 0.888413800832
+Compatible compact source: trace 1.094e-13, input mass 0.693147180560
+Maximum sampled factorization error 1.272e-13
+Exact compatible Helmholtz quotient norm squared 1.980786788581
+n=128  kernel pairing 1.980786689152  M=-0.693147270775  M/M0=-1.000000130152
+       max |rho-eta H rho-source| 2.181e-09
+n=256  kernel pairing 1.980786782369  M=-0.693147186196  M/M0=-1.000000008130
+       max |rho-eta H rho-source| 1.363e-10
+Incompatible bump: eps times the truncated shell squared norm
+  eps=0.01000: 0.0242821594
+  eps=0.00100: 0.0244855492
+  eps=0.00010: 0.0245051190
+  eps=0.00001: 0.0245070683
+  exact limit: 0.0245072848
+PASS

@@ -1,0 +1,18 @@
+Pure stretch, equal independent noise in each transported radius difference
+Quantiles: 0.02 0.05 0.10 0.20 0.30 0.40 0.50 0.60 0.70 0.80 0.90 0.95 0.98
+Unstretched reference r0(.50)=2.3296400668
+Local Jacobian at zero stretch. Target sd(log tau)=0.10
+N = 192
+Masses 1,2  stretch 0.1%  fit ignoring stretch: alpha=1.14296220 tau=0.91599072
+|R(.50)|=1.0312428e-04  |R(.98)|=8.0016512e-04  ratio=7.75923
+Joint noiseless fit: alpha=1.25000000 tau=1.00000000 epsilon=0.001000000
+Masses 1,2  sigma_R=5.84297282e-04  relative=0.025081% of r0(.50)
+Masses 8,16  sigma_R=1.24215565e-02  relative=0.533196% of r0(.50)
+N = 384
+Masses 1,2  stretch 0.1%  fit ignoring stretch: alpha=1.14296220 tau=0.91599072
+|R(.50)|=1.0312428e-04  |R(.98)|=8.0016513e-04  ratio=7.75923
+Joint noiseless fit: alpha=1.25000000 tau=1.00000000 epsilon=0.001000000
+Masses 1,2  sigma_R=5.84297277e-04  relative=0.025081% of r0(.50)
+Masses 8,16  sigma_R=1.24215568e-02  relative=0.533196% of r0(.50)
+Relative changes on mesh refinement < 1e-5 for both holdouts and both tolerances
+PASS

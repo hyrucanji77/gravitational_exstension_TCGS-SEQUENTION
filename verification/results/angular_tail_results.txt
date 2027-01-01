@@ -1,0 +1,24 @@
+Exact radial residual, x=1/r, k=gamma*m
+x^6 before correction: (-3) k^2 tau^0; response: (24) k^0 tau^1
+  gamma*b = (1/8) k^2 tau^-1
+x^7 before correction: (-3) k^3 tau^-1; response: (120) k^0 tau^1
+  gamma*d = (1/40) k^3 tau^-2
+x^8 before correction: (-45) k^2 tau^1 + (-17/8) k^4 tau^-2; response: (360) k^0 tau^1
+  gamma*B0 = (1/8) k^2 tau^0 + (17/2880) k^4 tau^-3
+Mean residual through x^8: 0
+Projected bilaplacian (plain multiplier, log-to-plain multiplier)
+  degree 0: 360, -342
+  degree 1: 280, -306
+  degree 3: 0, -126
+  degree 5: 0, 198
+B1/(gamma*m^3/tau) = -3/1400 t.n, L1=0
+L3/(gamma*m^3/tau) = H3/21, L5=0; B3 and B5 undetermined at this order
+Rational enclosures rounded at beta=0.45, delta=0, y_e=1.8
+  gamma=m=tau=a_*=1
+  A2 = 0.062025719711160  B2 = -0.335600669806038
+  t.n = -0.211549230383719 z
+  H3 = -0.521677828939516 (z^3 - 3z/5)
+  B1 = 0.000453319779394 z
+  L3 = -0.024841801378072 (z^3 - 3z/5)
+  B0 = 377/2880 = 0.130902777777778
+PASS

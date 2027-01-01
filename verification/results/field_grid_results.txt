@@ -1,0 +1,24 @@
+y = 0.06 + 0.04 j, j = 0,...,98. Last field = 3.98.
+x = 0.05 * 100^(k/1000), k = 0,...,1000.
+Pairs 4851, axial peak y = 1.1639965314
+Both signs of det(v,v') at 1001 widths: 127 (2.6180%)
+Same calculation at 501 widths: 127; changed 0
+Adjacent oriented increments of both signs: 127; changed 0
+Transverse sign changes: 2132, also turning: 58
+Flagged pairs grouped by weaker field
+y1=1.14, count=46, min y2=2.18, max y2=3.98
+y1=1.18, count=52, min y2=1.94, max y2=3.98
+y1=1.22, count=8, min y2=1.82, max y2=2.10
+y1=1.26, count=5, min y2=1.74, max y2=1.90
+y1=1.30, count=4, min y2=1.66, max y2=1.78
+y1=1.34, count=4, min y2=1.58, max y2=1.70
+y1=1.38, count=3, min y2=1.54, max y2=1.62
+y1=1.42, count=3, min y2=1.50, max y2=1.58
+y1=1.46, count=2, min y2=1.50, max y2=1.54
+Off-grid example (1.47,1.51), target ratio -1.72
+x=0.5  R=-1.734043
+x=1.0  R=-1.701887
+x=2.0  R=-1.847567
+root x=0.580261963  transverse difference=0.00054256
+root x=1.251171725  transverse difference=0.00021539
+PASS

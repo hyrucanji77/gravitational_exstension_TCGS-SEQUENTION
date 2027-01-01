@@ -1,0 +1,12 @@
+Radial verification, tau = rho_bar = 1, manufactured compensated source
+   R    n       int r^2 sigma        int |v|^2 J            int gap     virial err     max |err|
+  18   36    -28.199131245967     6.203699808573     3.663540617515     -1.419e-02     1.419e-02
+  18   72    -28.184960709404     6.203701133805     3.663543263306      4.236e-09     4.236e-09
+  18  144    -28.184960713627     6.203701133805     3.663543263306      1.114e-11     1.114e-11
+  24  384    -28.184960713638     6.203701133805     3.663543263306     -1.066e-14     1.066e-14
+Max refinement change across seven quantities = 1.116e-11
+Minimum J = 0.657137126020  gap(0) = 0.035645968265  max sampled violation = 0.000e+00
+I0 = 6.646050354156  I1 = -0.453738939994  I2 = 0.011389719642
+Newton max = 8.674e-19  map change = 1.051e-15  heat mass = 2.760e-15
+Max difference from independent log series for H w = 1.110e-16
+PASS
